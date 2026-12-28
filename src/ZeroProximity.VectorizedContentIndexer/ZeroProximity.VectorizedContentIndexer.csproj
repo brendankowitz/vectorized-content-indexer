@@ -16,8 +16,8 @@
 
   <ItemGroup>
     <!-- Lucene.NET for BM25 keyword search -->
-    <PackageReference Include="Lucene.Net" Version="4.8.0-beta00016" />
-    <PackageReference Include="Lucene.Net.Analysis.Common" Version="4.8.0-beta00016" />
+    <PackageReference Include="Lucene.Net" Version="4.8.0-beta00018" />
+    <PackageReference Include="Lucene.Net.Analysis.Common" Version="4.8.0-beta00018" />
     <PackageReference Include="Lucene.Net.QueryParser" Version="4.8.0-beta00016" />
 
     <!-- ONNX Runtime: DirectML (GPU) on net9.0-windows, CPU runtime on all other platforms -->
